@@ -169,12 +169,12 @@ Homework-Assistant/
 
 ## Application
 ---
-<img src="Application/site_1.png" alt="Web application" width="70%">
-<img src="Application/site-2.png" alt="Web application" width="70%">
-<img src="Application/site-3.png" alt="Web application" width="70%">
-<img src="Application/site-4.png" alt="Web application" width="70%">
-<img src="Application/site-5.png" alt="Web application" width="70%">
-<img src="Application/site-6.png" alt="Web application" width="70%">
-<img src="Application/site-7.png" alt="Web application" width="70%">
-<img src="Application/fastapi-1.png" alt="Web application" width="70%">
-<img src="Application/fastapi-2.png" alt="Web application" width="70%">
+<img src="https://github.com/syssoni/homework-assistant-chatbot/blob/main/application/site_1.png" alt="Web application" width="70%">
+<img src="https://github.com/syssoni/homework-assistant-chatbot/blob/main/application/site-2.png" alt="Web application" width="70%">
+<img src="https://github.com/syssoni/homework-assistant-chatbot/blob/main/application/site-3.png" alt="Web application" width="70%">
+<img src="https://github.com/syssoni/homework-assistant-chatbot/blob/main/application/site-4.pn" alt="Web application" width="70%">
+<img src="https://github.com/syssoni/homework-assistant-chatbot/blob/main/application/site-5.pn" alt="Web application" width="70%">
+<img src="https://github.com/syssoni/homework-assistant-chatbot/blob/main/application/site-6.pn" alt="Web application" width="70%">
+<img src="https://github.com/syssoni/homework-assistant-chatbot/blob/main/application/site-7.pn" alt="Web application" width="70%">
+<img src="https://github.com/syssoni/homework-assistant-chatbot/blob/main/application/fastapi-1.png" alt="Web application" width="70%">
+<img src="https://github.com/syssoni/homework-assistant-chatbot/blob/main/application/fastapi-2.png" alt="Web application" width="70%">
