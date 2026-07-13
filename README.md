@@ -31,7 +31,7 @@ A RAG based homework assistant chatbot built using FASTAPI, React, LangChain and
 
     cd homework-assistant-chatbot
 ```
-** Backend Setup
+**Backend Setup**
 1. **Navigate to the backend folder**
 
 ```bash
